@@ -4,7 +4,7 @@
 
 ### دلتا وی‌پی‌ان | نسخه رسمی اندروید
 
-[![Download APK](https://img.shields.io/badge/دانلود_مستقیم-Delta_VPN_1.7.3-1677FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-1.7.3-arm64.apk)
+[![Download APK](https://img.shields.io/badge/دانلود_مستقیم-Delta_VPN_1.7.5-1677FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-1.7.5-arm64.apk)
 
 [![Buy subscription](https://img.shields.io/badge/خرید_اشتراک-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/deltavpn1bot)
 [![Support](https://img.shields.io/badge/پشتیبانی-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/delta_vpn12)
@@ -19,13 +19,13 @@
 
 | مشخصات | اطلاعات |
 | --- | --- |
-| نسخه رسمی | 1.7.3 |
+| نسخه رسمی | 1.7.5 |
 | سیستم‌عامل | Android |
 | معماری پردازنده | ARM64 (arm64-v8a) |
-| حجم فایل | 32.55 MB |
+| حجم فایل | 32.56 MB |
 | امضا | امضای دائمی Delta VPN |
 
-**[⬇️ دانلود مستقیم Delta VPN 1.7.3](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-1.7.3-arm64.apk)**
+**[⬇️ دانلود مستقیم Delta VPN 1.7.5](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-1.7.5-arm64.apk)**
 
 [مشاهده آخرین نسخه و به‌روزرسانی‌ها](https://github.com/deltacoms/deltavpn/releases/latest)
 
@@ -54,12 +54,12 @@
 
 فایل را فقط از این صفحه رسمی دریافت کنید و نام کاربری و رمز عبور سرویس خود را در اختیار دیگران قرار ندهید.
 
-- [هش SHA-256 فایل APK](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-1.7.3-arm64.apk.sha256)
-- [اثر انگشت گواهی امضای برنامه](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-signing-cert.sha256)
+- [هش SHA-256 فایل APK](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-1.7.5-arm64.apk.sha256)
+- [اثر انگشت گواهی امضای برنامه](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-signing-cert.sha256)
 
 این برنامه بر پایه [v2rayNG](https://github.com/2dust/v2rayNG) توسعه یافته است. سورس متناظر منتشرشده و اطلاعات مجوز از طریق لینک‌های زیر در دسترس هستند:
 
-- [دانلود آرشیو سورس نسخه 1.7.3](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-source.tar.gz)
+- [دانلود آرشیو سورس نسخه 1.7.5](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-source.tar.gz)
 - [مجوز GNU GPL-3.0](https://github.com/2dust/v2rayNG/blob/57907cf354d9769200ed4717b4430d605abe0952/LICENSE)
 
 </div>
