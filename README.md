@@ -1,27 +1,73 @@
-# 🔷 دلتا وی‌پی‌ان | Delta VPN
+<div align="center">
 
-به صفحه رسمی انتشار برنامه اندروید دلتا وی‌پی‌ان خوش آمدید.
+# 🔷 DELTA VPN
+
+### دلتا وی‌پی‌ان | نسخه رسمی اندروید
+
+[![Download APK](https://img.shields.io/badge/دانلود_مستقیم-Delta_VPN_1.7.3-1677FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-1.7.3-arm64.apk)
+
+[![Buy subscription](https://img.shields.io/badge/خرید_اشتراک-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/deltavpn1bot)
+[![Support](https://img.shields.io/badge/پشتیبانی-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/delta_vpn12)
+
+</div>
+
+<div dir="rtl">
 
 ## 📲 دانلود برنامه
 
-آخرین نسخه رسمی برنامه پس از انتشار در بخش [Releases](https://github.com/deltacoms/deltavpn/releases) در دسترس خواهد بود.
+به صفحه رسمی انتشار دلتا وی‌پی‌ان خوش آمدید. برای نصب برنامه اندروید، فایل APK را از لینک زیر دریافت کنید.
 
-## 🚀 راهنمای شروع
-
-1. فایل APK نسخه رسمی را دانلود و روی گوشی اندرویدی خود نصب کنید.
-2. برای خرید اشتراک وارد ربات رسمی دلتا وی‌پی‌ان شوید.
-3. لینک اشتراک دریافتی را در برنامه وارد کنید.
-4. روی دکمه اتصال بزنید.
-
-## 🛒 خرید اشتراک و پشتیبانی
-
-| خدمات | لینک رسمی |
+| مشخصات | اطلاعات |
 | --- | --- |
-| خرید و مدیریت اشتراک | [@deltavpn1bot](https://t.me/deltavpn1bot) |
-| پشتیبانی | [@delta_vpn12](https://t.me/delta_vpn12) |
+| نسخه رسمی | 1.7.3 |
+| سیستم‌عامل | Android |
+| معماری پردازنده | ARM64 (arm64-v8a) |
+| حجم فایل | 32.55 MB |
+| امضا | امضای دائمی Delta VPN |
 
-برای دریافت به‌روزرسانی‌ها فقط از همین صفحه رسمی استفاده کنید. لینک اشتراک خود را با دیگران به اشتراک نگذارید.
+**[⬇️ دانلود مستقیم Delta VPN 1.7.3](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-1.7.3-arm64.apk)**
+
+[مشاهده آخرین نسخه و به‌روزرسانی‌ها](https://github.com/deltacoms/deltavpn/releases/latest)
+
+## 🚀 راهنمای نصب و اتصال
+
+1. فایل APK را از لینک رسمی دانلود کنید.
+2. فایل را باز کنید و در صورت نیاز، اجازه نصب از همین منبع را در تنظیمات اندروید فعال کنید.
+3. برنامه را نصب و اجرا کنید.
+4. برای خرید اشتراک وارد [ربات رسمی دلتا وی‌پی‌ان](https://t.me/deltavpn1bot) شوید.
+5. لینک اشتراک دریافتی را در برنامه وارد کنید.
+6. روی دکمه اتصال بزنید و در صورت درخواست اندروید، مجوز اتصال VPN را تأیید کنید.
+
+## 🛒 خرید اشتراک
+
+جهت خرید و مدیریت اشتراک، وارد ربات رسمی ما در تلگرام شوید:
+
+**[@deltavpn1bot](https://t.me/deltavpn1bot)**
+
+## 💬 پشتیبانی
+
+در صورت وجود سؤال یا مشکل در نصب، خرید اشتراک یا اتصال به برنامه، با پشتیبانی در ارتباط باشید:
+
+**[@delta_vpn12](https://t.me/delta_vpn12)**
+
+## 🔐 اصالت فایل و مجوز
+
+فایل را فقط از این صفحه رسمی دریافت کنید و لینک اشتراک شخصی خود را در اختیار دیگران قرار ندهید.
+
+- [هش SHA-256 فایل APK](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-1.7.3-arm64.apk.sha256)
+- [اثر انگشت گواهی امضای برنامه](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-signing-cert.sha256)
+
+این برنامه بر پایه [v2rayNG](https://github.com/2dust/v2rayNG) توسعه یافته است. سورس متناظر منتشرشده و اطلاعات مجوز از طریق لینک‌های زیر در دسترس هستند:
+
+- [دانلود آرشیو سورس نسخه 1.7.3](https://github.com/deltacoms/deltavpn/releases/download/v1.7.3/DeltaVPN-source.tar.gz)
+- [مجوز GNU GPL-3.0](https://github.com/2dust/v2rayNG/blob/57907cf354d9769200ed4717b4430d605abe0952/LICENSE)
+
+</div>
 
 ---
 
-**Delta VPN • دلتا وی‌پی‌ان**
+<div align="center">
+
+**DELTA VPN • دلتا وی‌پی‌ان**
+
+</div>
