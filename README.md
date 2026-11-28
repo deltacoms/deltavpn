@@ -2,65 +2,61 @@
 
 # 🔷 DELTA VPN
 
-### دلتا وی‌پی‌ان | نسخه رسمی اندروید
+### دلتا وی‌پی‌ان | مرکز رسمی دانلود اندروید و ویندوز
 
-[![Download APK](https://img.shields.io/badge/دانلود_مستقیم-Delta_VPN_1.7.5-1677FF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-1.7.5-arm64.apk)
+[![Android](https://img.shields.io/badge/Android-ARM64-35A86A?style=for-the-badge&logo=android&logoColor=white)](#android)
+[![Windows](https://img.shields.io/badge/Windows-x64-1677FF?style=for-the-badge&logo=windows&logoColor=white)](#windows)
 
-[![Buy subscription](https://img.shields.io/badge/خرید_اشتراک-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/deltavpn1bot)
-[![Support](https://img.shields.io/badge/پشتیبانی-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/delta_vpn12)
+[![خرید اشتراک](https://img.shields.io/badge/خرید_اشتراک-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/deltavpn1bot)
+[![پشتیبانی](https://img.shields.io/badge/پشتیبانی-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/delta_vpn12)
 
 </div>
 
 <div dir="rtl">
 
-## 📲 دانلود برنامه
+## دانلود آخرین نسخه‌ها
 
-به صفحه رسمی انتشار دلتا وی‌پی‌ان خوش آمدید. برای نصب برنامه اندروید، فایل APK را از لینک زیر دریافت کنید.
+<a id="android"></a>
 
-| مشخصات | اطلاعات |
+### 📱 اندروید | Android
+
+<!-- android-download -->
+**نسخه 1.8.8 · Android ARM64**
+
+[⬇️ دانلود مستقیم APK](https://github.com/deltacoms/deltavpn/releases/download/v1.8.8/DeltaVPN-1.8.8-arm64.apk) · [SHA-256](https://github.com/deltacoms/deltavpn/releases/download/v1.8.8/DeltaVPN-1.8.8-arm64.apk.sha256) · [سورس متناظر](https://github.com/deltacoms/deltavpn/releases/download/v1.8.8/DeltaVPN-source.tar.gz)
+
+[آخرین نسخه اندروید](https://github.com/deltacoms/deltavpn/releases/latest)
+<!-- /android-download -->
+
+<a id="windows"></a>
+
+### 🖥 ویندوز | Windows
+
+<!-- windows-download -->
+نسخه ویندوز برای انتشار عمومی آماده‌سازی می‌شود. لینک نصب و پرتابل پس از انتشار موفق به‌صورت خودکار در همین بخش قرار می‌گیرند.
+<!-- /windows-download -->
+
+[آرشیو همه نسخه‌ها](https://github.com/deltacoms/deltavpn/releases)
+
+## راهنمای نصب
+
+| اندروید | ویندوز |
 | --- | --- |
-| نسخه رسمی | 1.7.5 |
-| سیستم‌عامل | Android |
-| معماری پردازنده | ARM64 (arm64-v8a) |
-| حجم فایل | 32.56 MB |
-| امضا | امضای دائمی Delta VPN |
+| فایل APK را دریافت و نصب کنید. | فایل EXE x64 را دریافت و نصب کنید. |
+| مجوز VPN را تأیید کنید. | پیش از به‌روزرسانی، برنامه را کامل ببندید و کیل سوئیچ را خاموش کنید. |
+| با اطلاعات اشتراک وارد شوید و اتصال را بزنید. | با اطلاعات اشتراک وارد شوید و اتصال را بزنید. |
 
-**[⬇️ دانلود مستقیم Delta VPN 1.7.5](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-1.7.5-arm64.apk)**
+## خرید اشتراک و پشتیبانی
 
-[مشاهده آخرین نسخه و به‌روزرسانی‌ها](https://github.com/deltacoms/deltavpn/releases/latest)
+- ربات رسمی خرید و مدیریت اشتراک: [@deltavpn1bot](https://t.me/deltavpn1bot)
+- پشتیبانی: [@delta_vpn12](https://t.me/delta_vpn12)
 
-## 🚀 راهنمای نصب و اتصال
+## اصالت فایل‌ها و مجوزها
 
-1. فایل APK را از لینک رسمی دانلود کنید.
-2. فایل را باز کنید و در صورت نیاز، اجازه نصب از همین منبع را در تنظیمات اندروید فعال کنید.
-3. برنامه را نصب و اجرا کنید.
-4. برای خرید اشتراک وارد [ربات رسمی دلتا وی‌پی‌ان](https://t.me/deltavpn1bot) شوید.
-5. نام کاربری و رمز عبور سرویس مخصوص برنامه را از ربات دریافت و در صفحه ورود برنامه وارد کنید.
-6. پس از ورود، روی دکمه اتصال بزنید و در صورت درخواست اندروید، مجوز اتصال VPN را تأیید کنید.
+فقط از همین ریپوی رسمی دانلود کنید. SHA-256 هر فایل در انتشار مربوط به آن موجود است. هش جایگزین امضای دیجیتال نیست.
 
-## 🛒 خرید اشتراک
-
-جهت خرید و مدیریت اشتراک، وارد ربات رسمی ما در تلگرام شوید:
-
-**[@deltavpn1bot](https://t.me/deltavpn1bot)**
-
-## 💬 پشتیبانی
-
-در صورت وجود سؤال یا مشکل در نصب، خرید اشتراک یا اتصال به برنامه، با پشتیبانی در ارتباط باشید:
-
-**[@delta_vpn12](https://t.me/delta_vpn12)**
-
-## 🔐 اصالت فایل و مجوز
-
-فایل را فقط از این صفحه رسمی دریافت کنید و نام کاربری و رمز عبور سرویس خود را در اختیار دیگران قرار ندهید.
-
-- [هش SHA-256 فایل APK](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-1.7.5-arm64.apk.sha256)
-- [اثر انگشت گواهی امضای برنامه](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-signing-cert.sha256)
-
-این برنامه بر پایه [v2rayNG](https://github.com/2dust/v2rayNG) توسعه یافته است. سورس متناظر منتشرشده و اطلاعات مجوز از طریق لینک‌های زیر در دسترس هستند:
-
-- [دانلود آرشیو سورس نسخه 1.7.5](https://github.com/deltacoms/deltavpn/releases/download/v1.7.5/DeltaVPN-source.tar.gz)
-- [مجوز GNU GPL-3.0](https://github.com/2dust/v2rayNG/blob/57907cf354d9769200ed4717b4430d605abe0952/LICENSE)
+- اندروید: بر پایه [v2rayNG](https://github.com/2dust/v2rayNG) با مجوز GPL-3.0؛ آرشیو سورس متناظر و اثر انگشت گواهی امضا در هر انتشار اندروید موجود است.
+- ویندوز: موتورهای sing-box و Xray بدون تغییر به همراه اطلاعیه‌های مجوز توزیع می‌شوند؛ لینک سورس دقیق موتورهای هر نسخه در توضیحات انتشار قرار می‌گیرد. فایل نصب ویندوز فعلاً امضای Authenticode ندارد.
 
 </div>
 
