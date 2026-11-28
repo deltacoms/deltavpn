@@ -33,7 +33,11 @@
 ### 🖥 ویندوز | Windows
 
 <!-- windows-download -->
-نسخه ویندوز برای انتشار عمومی آماده‌سازی می‌شود. لینک نصب و پرتابل پس از انتشار موفق به‌صورت خودکار در همین بخش قرار می‌گیرند.
+**نسخه 0.1.7 · Windows 10/11 x64**
+
+[⬇️ دانلود مستقیم فایل نصب EXE](https://github.com/deltacoms/deltavpn/releases/download/windows-v0.1.7/DeltaVPN-Setup-0.1.7-x64.exe) · [نسخه پرتابل ZIP](https://github.com/deltacoms/deltavpn/releases/download/windows-v0.1.7/DeltaVPN-Windows-0.1.7-x64.zip) · [SHA-256](https://github.com/deltacoms/deltavpn/releases/download/windows-v0.1.7/DeltaVPN-Setup-0.1.7-x64.exe.sha256)
+
+[اطلاعات انتشار](https://github.com/deltacoms/deltavpn/releases/tag/windows-v0.1.7) · فایل EXE فعلاً فاقد امضای Authenticode است.
 <!-- /windows-download -->
 
 [آرشیو همه نسخه‌ها](https://github.com/deltacoms/deltavpn/releases)
