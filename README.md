@@ -21,9 +21,9 @@
 ### 📱 اندروید | Android
 
 <!-- android-download -->
-**نسخه 1.9.1 · Android ARM64**
+**نسخه 1.9.2 · Android ARM64**
 
-[⬇️ دانلود مستقیم APK](https://github.com/deltacoms/deltavpn/releases/download/v1.9.1/DeltaVPN-1.9.1-arm64.apk) · [SHA-256](https://github.com/deltacoms/deltavpn/releases/download/v1.9.1/DeltaVPN-1.9.1-arm64.apk.sha256) · [سورس متناظر](https://github.com/deltacoms/deltavpn/releases/download/v1.9.1/DeltaVPN-source.tar.gz)
+[⬇️ دانلود مستقیم APK](https://github.com/deltacoms/deltavpn/releases/download/v1.9.2/DeltaVPN-1.9.2-arm64.apk) · [SHA-256](https://github.com/deltacoms/deltavpn/releases/download/v1.9.2/DeltaVPN-1.9.2-arm64.apk.sha256) · [سورس متناظر](https://github.com/deltacoms/deltavpn/releases/download/v1.9.2/DeltaVPN-source.tar.gz)
 
 [آخرین نسخه اندروید](https://github.com/deltacoms/deltavpn/releases/latest)
 <!-- /android-download -->
